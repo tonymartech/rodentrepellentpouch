@@ -5,6 +5,8 @@ h1: How Long Do Rodent Repellent Pouches Last?
 slug: how-long-do-rodent-repellent-pouches-last
 type: article
 updated: 2026-12-03
+image: /static/img/how-long-do-rodent-repellent-pouches-last.jpg
+image_alt: A fresh repellent sachet beside an older faded one and a calendar marking replacement dates
 ---
 Most rodent repellent pouches last about 30 days, according to the major brands' labels, and can last longer, up to about 90 days, in a cool, sealed space like a winterized RV. Heat, airflow and moisture all make the scent fade faster. The practical rule every label shares is simple: replace the pouch when you can no longer smell it.
 

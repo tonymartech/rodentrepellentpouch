@@ -5,6 +5,8 @@ h1: How to Use Rodent Repellent Pouches in a Car Engine Bay
 slug: rodent-repellent-pouches-for-car-engine
 type: article
 updated: 2026-12-03
+image: /static/img/rodent-repellent-pouches-for-car-engine.jpg
+image_alt: Open car engine bay with a repellent pouch on the battery tray, away from belts and exhaust
 nav: Car engine
 ---
 

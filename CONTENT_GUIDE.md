@@ -15,10 +15,17 @@ h1: <on-page H1>
 slug: <slug, same as filename; "index" for home>
 type: article | page
 updated: 2026-12-03
+image: /static/img/<slug>.jpg
+image_alt: <specific description of the hero photo, 10-20 words>
 nav: <optional short label if page belongs in top nav>
 ---
 <markdown body>
 ```
+
+## Images (required for every article)
+- Every article gets a hero photo generated with codex CLI (ChatGPT plan, not a paid API): add a line `<slug><TAB><scene>` to `img-src/prompts.tsv`, run `./gen_images.sh` (sequential, about 2 min per image), output `static/img/<slug>.jpg` 1200x800.
+- Scene: realistic editorial photo, no text, no logos, no rodents, no dead animals. Alt text describes what is actually in the photo.
+- Add the page to the "Guides" list on `content/index.md`.
 
 ## Body rules
 - First paragraph answers the search question directly in 2-3 sentences.
@@ -48,6 +55,12 @@ nav: <optional short label if page belongs in top nav>
 - `/fresh-cab-vs-grandpa-gus/`
 - `/best-rodent-repellent-pouches/`
 - `/are-rodent-repellent-pouches-safe-for-pets/`
+- `/rodent-repellent-pouches-for-lawn-mower-and-tractor/`
+- `/rodent-repellent-pouches-for-storage-unit/`
+- `/rodent-repellent-pouches-for-attic/`
+- `/repellent-pouches-vs-ultrasonic-repellers/`
+- `/do-dryer-sheets-keep-mice-away/`
+- `/homemade-peppermint-mouse-repellent-pouches/`
 - `/about/`
 
 ## Known facts (verify/cite when used)

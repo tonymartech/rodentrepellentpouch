@@ -5,6 +5,8 @@ h1: Best Rodent Repellent Pouches: A Label-by-Label Buyer's Guide
 slug: best-rodent-repellent-pouches
 type: article
 updated: 2026-12-03
+image: /static/img/best-rodent-repellent-pouches.jpg
+image_alt: Row of five unbranded rodent repellent pouches in paper, kraft, muslin and mesh on a shelf
 nav: Best pouches
 ---
 The best rodent repellent pouch is the one whose label matches your space: a vehicle, an RV, a closet, or a large garage. Most pouches on the US market use peppermint, cinnamon, or similar plant oils and promise about 30 days per pouch, but they differ a lot in coverage per pouch, registration type, and price. This guide compares seven common brands on public facts only, so you can choose by use case instead of by ad copy.

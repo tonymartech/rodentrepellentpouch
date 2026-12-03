@@ -5,6 +5,8 @@ h1: Are Rodent Repellent Pouches Safe for Pets?
 slug: are-rodent-repellent-pouches-safe-for-pets
 type: article
 updated: 2026-12-03
+image: /static/img/are-rodent-repellent-pouches-safe-for-pets.jpg
+image_alt: Dog and cat relaxing in a living room while a repellent pouch sits on a high shelf out of reach
 ---
 Rodent repellent pouches are not something to leave where a dog or cat can reach them. Most pouches contain low percentages of plant oils such as peppermint or cinnamon, and veterinary sources list several of those oils as harmful to pets, with cats the most sensitive. Used as the label directs and kept out of reach of children and pets, pouches are a common choice in garages, vehicles, and storage areas, but no pouch is risk-free around animals. Plant oils can bother cats; ask your vet before using them in a home with cats.
 

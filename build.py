@@ -85,7 +85,20 @@ def jsonld(page: dict, updated: str) -> str:
         graph.append({"@type": "Article", "headline": page["h1"], "description": page["description"],
                       "dateModified": updated, "datePublished": page.get("published", updated),
                       "author": org, "publisher": org, "mainEntityOfPage": SITE + url_of(page["slug"])})
+        if hero_src(page):
+            graph[-1]["image"] = {"@type": "ImageObject", "url": SITE + page["image"], "width": 1200, "height": 800,
+                                  "caption": page.get("image_alt", "")}
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+
+
+def hero_src(page: dict) -> str:
+    """Hero image path if the page declares one and the file exists (images are generated separately)."""
+    img = page.get("image", "")
+    if img and (ROOT / img.lstrip("/")).exists():
+        return img
+    if img:
+        print(f"  no image file yet for {page['slug']}: {img}")
+    return ""
 
 
 def layout(page: dict, body: str, toc: list, nav: list, updated: str) -> str:
@@ -95,6 +108,10 @@ def layout(page: dict, body: str, toc: list, nav: list, updated: str) -> str:
     if page["type"] == "article" and len(toc) >= 3:
         toc_html = '<nav class="toc" aria-label="On this page"><p>On this page</p><ol>' + "".join(
             f'<li><a href="#{i}">{html.escape(n)}</a></li>' for i, n in toc) + "</ol></nav>"
+    hero = hero_src(page)
+    hero_html = (f'<figure class="hero"><img src="{hero}" alt="{html.escape(page.get("image_alt", page["h1"]))}" '
+                 'width="1200" height="800" fetchpriority="high"></figure>') if hero else ""
+    og_img = SITE + (hero or "/static/bioguard.jpg")
     meta_line = f'<p class="meta">By the Gardenizi team · Updated {date.fromisoformat(updated).strftime("%B %-d, %Y")}</p>' if page["type"] == "article" else ""
     return f"""<!doctype html>
 <html lang="en">
@@ -108,7 +125,8 @@ def layout(page: dict, body: str, toc: list, nav: list, updated: str) -> str:
 <meta property="og:title" content="{html.escape(page["title"])}">
 <meta property="og:description" content="{html.escape(page["description"])}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}/static/bioguard.jpg">
+<meta property="og:image" content="{og_img}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/static/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600;700&display=swap" rel="stylesheet">
@@ -124,6 +142,7 @@ def layout(page: dict, body: str, toc: list, nav: list, updated: str) -> str:
 <article class="page page-{page["type"]}">
 <h1>{html.escape(page["h1"])}</h1>
 {meta_line}
+{hero_html}
 {toc_html}
 {body}
 </article>

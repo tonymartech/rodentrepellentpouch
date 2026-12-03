@@ -5,6 +5,8 @@ h1: Rodent Repellent Pouches
 slug: index
 type: page
 updated: 2026-12-03
+image: /static/img/index.jpg
+image_alt: Tidy home garage with a car's hood open and plain fabric repellent pouches on a shelf and in the engine bay
 nav: Home
 ---
 Rodent repellent pouches are small sachets of plant fiber or granules infused with strong-smelling oils such as peppermint, cinnamon or balsam fir. You set them in enclosed spaces like a parked car, a stored RV, a boat cabin or a garage, and the scent is meant to make the space unpleasant enough that mice look elsewhere to nest. They work best as one layer of prevention alongside sealing entry gaps, not as a fix for mice already living in your home.
@@ -112,14 +114,29 @@ This site is run by Gardenizi, a US garden brand. Learn more on our [About page]
 
 ## Guides
 
+### The basics
+
 - [Do rodent repellent pouches work?](/do-rodent-repellent-pouches-work/)
 - [How long do rodent repellent pouches last?](/how-long-do-rodent-repellent-pouches-last/)
 - [How many rodent repellent pouches do I need?](/how-many-rodent-repellent-pouches-do-i-need/)
-- [Rodent repellent pouches for a car engine](/rodent-repellent-pouches-for-car-engine/)
-- [Rodent repellent pouches for an RV or camper](/rodent-repellent-pouches-for-rv-camper/)
-- [Rodent repellent pouches for a boat](/rodent-repellent-pouches-for-boat/)
-- [Rodent repellent pouches for a garage and shed](/rodent-repellent-pouches-for-garage-and-shed/)
-- [Fresh Cab vs Grandpa Gus's](/fresh-cab-vs-grandpa-gus/)
-- [Best rodent repellent pouches](/best-rodent-repellent-pouches/)
 - [Are rodent repellent pouches safe for pets?](/are-rodent-repellent-pouches-safe-for-pets/)
-- [About this site](/about/)
+
+### By place
+
+- [Car engine](/rodent-repellent-pouches-for-car-engine/)
+- [RV or camper](/rodent-repellent-pouches-for-rv-camper/)
+- [Boat](/rodent-repellent-pouches-for-boat/)
+- [Garage and shed](/rodent-repellent-pouches-for-garage-and-shed/)
+- [Lawn mower and tractor](/rodent-repellent-pouches-for-lawn-mower-and-tractor/)
+- [Storage unit](/rodent-repellent-pouches-for-storage-unit/)
+- [Attic](/rodent-repellent-pouches-for-attic/)
+
+### Comparisons and alternatives
+
+- [Best rodent repellent pouches](/best-rodent-repellent-pouches/)
+- [Fresh Cab vs Grandpa Gus's](/fresh-cab-vs-grandpa-gus/)
+- [Repellent pouches vs ultrasonic repellers](/repellent-pouches-vs-ultrasonic-repellers/)
+- [Do dryer sheets keep mice away?](/do-dryer-sheets-keep-mice-away/)
+- [Homemade peppermint mouse repellent pouches](/homemade-peppermint-mouse-repellent-pouches/)
+
+[About this site](/about/)

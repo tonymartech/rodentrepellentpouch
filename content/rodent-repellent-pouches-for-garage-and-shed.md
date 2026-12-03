@@ -5,6 +5,8 @@ h1: Rodent Repellent Pouches for Garages, Sheds and Barns
 slug: rodent-repellent-pouches-for-garage-and-shed
 type: article
 updated: 2026-12-03
+image: /static/img/rodent-repellent-pouches-for-garage-and-shed.jpg
+image_alt: Garden shed with tools, potting soil and a mower, with repellent pouches tucked on shelves
 nav: Garage & shed
 ---
 

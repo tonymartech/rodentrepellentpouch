@@ -5,6 +5,8 @@ h1: Rodent Repellent Pouches for RVs and Campers: Storage Checklist
 slug: rodent-repellent-pouches-for-rv-camper
 type: article
 updated: 2026-12-03
+image: /static/img/rodent-repellent-pouches-for-rv-camper.jpg
+image_alt: Travel trailer in winter storage with a repellent pouch being placed in an exterior compartment
 nav: RV & camper
 ---
 

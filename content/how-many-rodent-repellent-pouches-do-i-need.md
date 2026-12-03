@@ -5,6 +5,8 @@ h1: How Many Rodent Repellent Pouches Do I Need?
 slug: how-many-rodent-repellent-pouches-do-i-need
 type: article
 updated: 2026-12-03
+image: /static/img/how-many-rodent-repellent-pouches-do-i-need.jpg
+image_alt: Garage floor plan sketch with a tape measure and repellent pouches placed at the corners
 ---
 For prevention, a common label rule is one pouch per 125 square feet; where you see signs of mice, Fresh Cab's label calls for one pouch per 8 square feet of the problem area. A stored car usually takes about 3 pouches, an average RV or boat about 4, and a two-car garage about 4 for prevention. Always round up, and put extra pouches where mice actually travel rather than spreading them evenly across an open floor.
 

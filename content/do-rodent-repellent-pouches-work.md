@@ -5,6 +5,8 @@ h1: Do Rodent Repellent Pouches Work?
 slug: do-rodent-repellent-pouches-work
 type: article
 updated: 2026-12-03
+image: /static/img/do-rodent-repellent-pouches-work.jpg
+image_alt: Hand placing a repellent sachet in a kitchen cabinet with caulk and steel wool ready to seal gaps
 nav: Do they work?
 ---
 Rodent repellent pouches can help keep mice from settling in small, closed spaces like a stored car, RV, boat or storage bin, but the evidence for them is limited and the effect fades as the scent fades. University Extension experts describe scent repellents as temporary at best and not reliable on their own. They work best as a second layer after you seal entry gaps and remove food and nesting material.

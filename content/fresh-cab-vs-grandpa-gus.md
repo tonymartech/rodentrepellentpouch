@@ -5,6 +5,8 @@ h1: Fresh Cab vs Grandpa Gus's: How the Two Pouches Compare
 slug: fresh-cab-vs-grandpa-gus
 type: article
 updated: 2026-12-03
+image: /static/img/fresh-cab-vs-grandpa-gus.jpg
+image_alt: Two styles of botanical repellent pouch side by side with balsam fir, cinnamon sticks and mint
 ---
 Fresh Cab and Grandpa Gus's are the two pouch brands most people find first, and they are built differently. Fresh Cab uses 2% balsam fir oil and is a federally registered pesticide, while Grandpa Gus's uses a peppermint and cinnamon oil blend sold under the EPA's minimum-risk exemption. Fresh Cab costs more per pouch; Grandpa Gus's lists more square feet per pouch. Below is what each label and retailer listing actually says, so you can pick the one that fits your space.
 

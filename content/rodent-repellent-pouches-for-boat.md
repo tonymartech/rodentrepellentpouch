@@ -5,6 +5,8 @@ h1: Rodent Repellent Pouches for Boats in Winter Storage
 slug: rodent-repellent-pouches-for-boat
 type: article
 updated: 2026-12-03
+image: /static/img/rodent-repellent-pouches-for-boat.jpg
+image_alt: Trailered boat under a winter cover with repellent pouches in the dry storage hatch
 nav: Boat
 ---
 
