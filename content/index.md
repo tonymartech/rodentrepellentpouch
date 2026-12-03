@@ -123,6 +123,7 @@ This site is run by Gardenizi, a US garden brand. Learn more on our [About page]
 - [Do rodent repellent pouches work?](/do-rodent-repellent-pouches-work/)
 - [How long do rodent repellent pouches last?](/how-long-do-rodent-repellent-pouches-last/)
 - [How many rodent repellent pouches do I need?](/how-many-rodent-repellent-pouches-do-i-need/)
+- [When to put out rodent repellent pouches](/when-to-put-out-rodent-repellent-pouches/)
 - [Are rodent repellent pouches safe for pets?](/are-rodent-repellent-pouches-safe-for-pets/)
 
 ### By place
@@ -134,11 +135,13 @@ This site is run by Gardenizi, a US garden brand. Learn more on our [About page]
 - [Lawn mower and tractor](/rodent-repellent-pouches-for-lawn-mower-and-tractor/)
 - [Storage unit](/rodent-repellent-pouches-for-storage-unit/)
 - [Attic](/rodent-repellent-pouches-for-attic/)
+- [Cabin or vacation home](/rodent-repellent-pouches-for-cabin/)
 
 ### Comparisons and alternatives
 
 - [Best rodent repellent pouches](/best-rodent-repellent-pouches/)
 - [Fresh Cab vs Grandpa Gus's](/fresh-cab-vs-grandpa-gus/)
+- [Grandpa Gus's vs Mighty Mint](/grandpa-gus-vs-mighty-mint/)
 - [Repellent pouches vs ultrasonic repellers](/repellent-pouches-vs-ultrasonic-repellers/)
 - [Do dryer sheets keep mice away?](/do-dryer-sheets-keep-mice-away/)
 - [Homemade peppermint mouse repellent pouches](/homemade-peppermint-mouse-repellent-pouches/)
