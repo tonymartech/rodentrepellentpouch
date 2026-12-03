@@ -36,6 +36,8 @@ Independent experts are cautious. NC State Extension notes there is [some eviden
 
 Pouches fit best in spaces that are closed most of the time, are not lived in, and attract mice looking for a quiet nest:
 
+![A covered patio storage box, an open car hood and a garage shelf, three places where pouches are commonly used](/static/img/index-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 - **Cars and trucks in storage.** Engine bays, trunks and cabins of vehicles that sit for weeks. EarthKind suggests one pouch in the trunk, one in the cabin and one under the hood while parked, and says to [remove the under-hood pouch before driving](https://www.earthkind.com/pages/faq/can-i-use-fresh-cab-in-a-vehicle-where-should-i-place-it).
 - **RVs and campers.** Especially winterized rigs with storage bays, slide-outs and cushions.
 - **Boats.** Cabins, lockers and engine compartments during off-season storage.
@@ -56,6 +58,8 @@ Be realistic about these situations:
 ## How to use pouches with sealing
 
 UC IPM, the University of California's pest program, calls [exclusion "the most successful and permanent form" of house mouse control](https://ipm.ucanr.edu/home-and-landscape/house-mouse/) and notes mice can enter through openings as small as 1/4 inch. Pouches work best as a second layer after that work. A simple order of operations:
+
+![Hands sealing a gap around a pipe with copper mesh, with caulk and a repellent pouch nearby](/static/img/index-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Find the gaps.** Check where pipes, wires and vents enter, the bottom of garage doors, and around RV and boat hull penetrations.
 2. **Seal what you can.** UC IPM suggests wire screen or coarse steel wool for small openings, since mice cannot chew through them.

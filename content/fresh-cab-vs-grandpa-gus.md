@@ -38,6 +38,8 @@ Prices are a snapshot. Fresh Cab: [Tractor Supply 4-pouch box at $24.99](https:/
 
 Fresh Cab's only active ingredient is balsam fir oil at 2.0%, carried in plant fibers with fragrance oil, according to the [label on file with the EPA](https://www3.epa.gov/pesticides/chem_search/ppls/082016-00001-20230410.pdf). Each pouch weighs 2.5 oz.
 
+![Balsam fir, cinnamon, peppermint leaves and an oil bottle, the kinds of botanicals used in pouches](/static/img/fresh-cab-vs-grandpa-gus-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 Grandpa Gus's lists two oils: peppermint at 0.57% and cinnamon at 0.43%, for about 1% total active oil on the [Tractor Supply listing](https://www.tractorsupply.com/tsc/product/grandpa-guss-mouse-repellent-pouches-2pk-6040110). The brand describes the second oil as a way to strengthen the scent compared with peppermint alone.
 
 A higher percentage on one label does not mean the product works better. Release rate, pouch material, temperature, and airflow all change how long scent lasts, and neither brand publishes head-to-head data against the other.
@@ -72,6 +74,8 @@ A simple rule of thumb: if you cannot smell the pouch up close, it is time to re
 Fresh Cab smells woodsy, like balsam fir, which some people describe as a Christmas-tree smell. Grandpa Gus's smells like peppermint with a cinnamon edge. If a pouch goes inside a car cabin or camper you sleep in, pick a scent you can live with for a month.
 
 ## Which to pick for...
+
+![Camper storage bay and tractor seat, two common places to pick a pouch for](/static/img/fresh-cab-vs-grandpa-gus-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 **Cars, trucks, and tractors in storage.** Fresh Cab's label names autos, trucks, and tractors directly and gives a per-vehicle count. Grandpa Gus's lists vehicle cabs and under-hood use. See our [car engine guide](/rodent-repellent-pouches-for-car-engine/) for placement away from belts and hot parts.
 

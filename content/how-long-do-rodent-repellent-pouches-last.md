@@ -30,6 +30,8 @@ The numbers vary a bit, but they cluster around 30 days for normal use, with lon
 
 A pouch does not run out the way a battery does. The oil in the carrier slowly evaporates. Once the concentration in the air drops below what a mouse finds unpleasant, the pouch is just a scented bag. NC State Extension makes this point about all scent repellents: [highly volatile oils disappear quickly](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice) once they are out in the environment.
 
+![A pouch on a hot, sunny garage shelf, where heat speeds up scent loss](/static/img/how-long-do-rodent-repellent-pouches-last-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 Three conditions speed that up.
 
 ### Heat
@@ -69,6 +71,8 @@ Notes on using the table:
 [[cta]]
 
 ## How to tell a pouch is spent
+
+![Hand comparing a dried-out pouch with a fresh one](/static/img/how-long-do-rodent-repellent-pouches-last-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 - **The smell test.** Open the space after it has been closed for a while. If you cannot smell mint, cinnamon or fir, the pouch is done.
 - **The squeeze test.** Squeeze the pouch gently and sniff. If even that releases no scent, it is spent.

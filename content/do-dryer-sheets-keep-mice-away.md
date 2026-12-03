@@ -31,6 +31,8 @@ The honest summary: a strong smell may make a mouse hesitate for a while, but no
 
 ## The practical problems with dryer sheets
 
+![Old dryer sheets gone limp and faded in a damp garage corner](/static/img/do-dryer-sheets-keep-mice-away-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 ### The scent fades in days
 
 A dryer sheet is designed to release its fragrance in a hot dryer and then leave a light scent on clothes. Out in a garage or engine bay, that fragrance keeps escaping into the air with nothing to slow it down. As a rule of thumb, most people notice the smell is much weaker within a few days to a week. RV writers at Getaway Couple put it at [a day or two up to about a week](https://www.getawaycouple.com/dryer-sheets-mice/). That matches the NC State point about volatile scents disappearing quickly.
@@ -72,6 +74,8 @@ On cash alone, household hacks are cheaper. What you pay for with a pouch is a l
 ## What to do instead of (or along with) dryer sheets
 
 If you are protecting a garage, shed, car or camper, put your effort in this order:
+
+![Installing a door sweep on a garage door, with a pouch nearby](/static/img/do-dryer-sheets-keep-mice-away-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Seal gaps of 1/4 inch or larger.** Use steel wool, hardware cloth, caulk and door sweeps. UC IPM ranks [exclusion](https://ipm.ucanr.edu/home-and-landscape/house-mouse/) above every other approach.
 2. **Remove food.** Move birdseed, grass seed, pet food and feed into sealed metal or heavy plastic bins.

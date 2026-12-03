@@ -31,6 +31,8 @@ The practical takeaway: rodents chewed car wiring long before anyone argued abou
 
 Pop the hood and look for:
 
+![Shredded nest material near a car air filter box, a common sign of rodent activity](/static/img/rodent-repellent-pouches-for-car-engine-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 - **Nesting material** such as shredded insulation, leaves, grass, paper or fabric. King County Public Health lists common nest spots as [between the battery and the vehicle frame, near the windshield wiper motors, and under the air intake ducting or inside the air filter](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/getting-rid-of-rats-mice/cleaning-infested-vehicles).
 - **Droppings** on the battery tray, fender wells or the top of the engine cover.
 - **Chewed wires, hoses or hood insulation**, often near the firewall.
@@ -80,6 +82,8 @@ EarthKind says its pouches release scent for [up to 30 days](https://www.earthki
 ## Parked cars vs daily drivers
 
 How often the car moves changes the plan more than anything else.
+
+![A covered stored car in the garage and a daily driver parked outside](/static/img/rodent-repellent-pouches-for-car-engine-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 **Daily drivers.** Illinois Extension says that [moving your vehicle a lot will discourage mice and may be one of the most effective preventive measures](https://extension.illinois.edu/blogs/illinois-wildside/2026-02-19-mouse-house). Keep pouches in the cabin and trunk, skip the engine bay while you are driving, and glance under the hood on weekends.
 

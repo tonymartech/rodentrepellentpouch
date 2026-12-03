@@ -22,6 +22,8 @@ The damage can be expensive. BoatUS notes that rats and mice [particularly like 
 
 Do these steps first. Pouches cannot compete with a cooler full of crumbs.
 
+![Cleaning out a boat and removing cushions before storage](/static/img/rodent-repellent-pouches-for-boat-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 1. **Remove all food, crumbs and trash.** Discover Boating says to make sure the boat is [free of food, crumbs or trash, then wipe it down](https://www.discoverboating.com/resources/rodents-off-boat). Check the bilge, lockers and glove box.
 2. **Take the cushions home.** Discover Boating recommends [removing cushions and upholstery and storing them separately](https://www.discoverboating.com/resources/rodents-off-boat). Do the same with life jackets, towels and anything a mouse could shred.
 3. **Seal holes.** Use [steel wool, wire mesh or caulk](https://www.discoverboating.com/resources/rodents-off-boat) on gaps around the engine area, wiring runs, vents, under seats and the bilge. UC IPM notes mice can enter through [openings as small as 1/4 inch](https://ipm.ucanr.edu/home-and-landscape/house-mouse/).
@@ -32,6 +34,8 @@ Do these steps first. Pouches cannot compete with a cooler full of crumbs.
 ## Where to place pouches on a boat
 
 EarthKind's directions for boats say to [place pouches in the cabin, the engine compartment and any enclosed storage areas](https://www.earthkind.com/products/fresh-cab-rodent-repellent). Here is how that maps onto common layouts:
+
+![Pouch placed inside a boat console compartment near the wiring](/static/img/rodent-repellent-pouches-for-boat-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 | Area | Where to set the pouch | Notes |
 |---|---|---|

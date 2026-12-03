@@ -45,6 +45,8 @@ Fresh Cab is registered with EPA (Reg. No. 82016-1) because balsam fir oil is no
 
 Based on what labels and Extension sources say about how scent behaves, pouches have their best shot when:
 
+![Pouch inside a small enclosed cabinet, the kind of space where scent builds up](/static/img/do-rodent-repellent-pouches-work-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 - **The space is small and closed.** A car cabin, an RV with the windows shut, a boat cabin under a cover, a storage tote, a tool cabinet.
 - **Mice have not moved in yet.** You are protecting a space before the season when mice look for shelter, rather than evicting an established nest.
 - **Entry points are already sealed or reduced.** Fewer ways in means less pressure on the scent.
@@ -56,6 +58,8 @@ A stored RV that has been cleaned out, had its hull and plumbing gaps sealed, an
 ## When pouches do not help much
 
 Pouches are a poor fit when:
+
+![A small pouch in a large open barn, where scent spreads out too fast to matter](/static/img/do-rodent-repellent-pouches-work-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 - **There is an active infestation in your living space.** Fresh droppings in the kitchen or noises in the walls call for direct action and, if needed, a licensed pest professional. A scent pouch will not move an established colony.
 - **The area is open or drafty.** Open barns, carports, patios and gardens let the scent blow away.

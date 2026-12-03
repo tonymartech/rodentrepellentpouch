@@ -28,6 +28,8 @@ If you see fresh droppings in several spots, you are past the point where a pouc
 
 Mice are good climbers. UC IPM says they can [run up any rough vertical surface](https://ipm.ucanr.edu/home-and-landscape/house-mouse/), travel along wires and squeeze through gaps about 1/4 inch tall. Brick, siding, downspouts and utility lines are all ladders to the roof. The CDC's sealing checklist points to [rafters, gables, eaves, soffits, attic vents, and holes for electrical, plumbing, cable and gas lines](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html).
 
+![Roofline with a soffit gap, gable vent and overhanging branch, common attic entry points](/static/img/rodent-repellent-pouches-for-attic-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 The usual attic entry points:
 
 | Entry point | What to look for |
@@ -45,6 +47,8 @@ The National Park Service's rodent exclusion manual, written for maintenance cre
 ## Seal first
 
 UC IPM calls exclusion [the most successful and permanent form of house mouse control](https://ipm.ucanr.edu/home-and-landscape/house-mouse/). In an attic, that means closing gaps without blocking the airflow the attic is designed to have.
+
+![Installing hardware cloth over an attic gable vent](/static/img/rodent-repellent-pouches-for-attic-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Screen vents, don't block them.** The NPS manual recommends screened vents or [covering attic vent openings with 1/4-inch-mesh hardware cloth](https://www.nps.gov/orgs/1103/upload/NPS-Rodent-Exclusion-Manual-Mechanical-Rodent-Proofing-Techniques_2019_508.pdf). For mice, it specifies 1/4-inch, 16 to 19 gauge hardware cloth. Fasten it to the framing behind gable louvers and soffit vents so it cannot be pushed aside.
 2. **Plug small holes, then caulk over the plug.** The CDC says to [fill small holes with steel wool and put caulk around it](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html) to hold it in place. The NPS manual adds that steel wool rusts and mice can work around it, so caulk over it every time; copper mesh is a rust-free alternative.

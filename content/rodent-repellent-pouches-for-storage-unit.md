@@ -37,6 +37,8 @@ What to do:
 
 ## Packing rules that keep mice out
 
+![Stacking lidded plastic bins on pallets in a storage unit](/static/img/rodent-repellent-pouches-for-storage-unit-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 | Do | Skip |
 |---|---|
 | Lidded plastic bins or metal containers | Cardboard for anything stored long-term |
@@ -94,6 +96,8 @@ Not all storage is rented. Bins in the garage, holiday decorations in the baseme
 ## Visit and refresh schedule
 
 The Fresh Cab label says the product lasts [up to 30 days in cold storage areas](https://www3.epa.gov/pesticides/chem_search/ppls/082016-00001-20230410.pdf) and that length of effectiveness depends on air exchange and temperature. The Grange Co-op listing gives [every 60 days](https://grangecoop.com/fresh-cab-botanical-rodent-repellent-4-pk) as the replacement interval for prevention. A climate-controlled unit stays warmer in winter, which can shorten pouch life.
+
+![Checking a storage unit and swapping in a fresh pouch during a visit](/static/img/rodent-repellent-pouches-for-storage-unit-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 | When | What to do |
 |---|---|

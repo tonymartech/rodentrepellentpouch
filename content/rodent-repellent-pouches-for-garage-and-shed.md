@@ -41,6 +41,8 @@ Riding mowers, garden tractors, ATVs and snow blowers sit for months with dry se
 
 No pouch can compete with an open bag of sunflower seed. Food storage is the single biggest fix in most garages.
 
+![Bird seed and pet food in sealed metal bins with a pouch nearby](/static/img/rodent-repellent-pouches-for-garage-and-shed-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 - **Use metal.** ICWDM recommends storing bulk and pet foods in [rodent-proof containers, such as metal containers with tight-fitting lids](https://icwdm.org/species/rodents/house-mice/house-mouse-damage-prevention-and-control-methods/). A galvanized trash can with a locking lid works well for seed and kibble.
 - **Keep every container closed.** UC IPM advises that [all food storage and garbage containers stay sealed](https://ipm.ucanr.edu/home-and-landscape/house-mouse/). Setting bins on a shelf or pallet, off the floor, also makes droppings easier to spot.
 - **Clean spills right away,** especially under feeders you fill in the garage.
@@ -85,6 +87,8 @@ EarthKind describes garages as [high-airflow spaces where pouches should be repl
 ## Seal first, then add pouches
 
 UC IPM calls exclusion [the most successful and permanent form of house mouse control](https://ipm.ucanr.edu/home-and-landscape/house-mouse/). The essentials:
+
+![Fitting a new bottom seal to a garage door](/static/img/rodent-repellent-pouches-for-garage-and-shed-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Find gaps of 1/4 inch or larger.** UC IPM says mice can get through openings that small, and ICWDM recommends [sealing openings larger than 1/4 inch with hardware cloth](https://icwdm.org/species/rodents/house-mice/house-mouse-damage-prevention-and-control-methods/).
 2. **Fix the doors.** Illinois Extension recommends [weather stripping or door sweeps on exterior and garage doors](https://extension.illinois.edu/blogs/illinois-wildside/2026-02-19-mouse-house). Replace a cracked or curled garage door bottom seal.

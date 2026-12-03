@@ -56,6 +56,8 @@ None of these labels says a pouch is safe for a pet to chew or eat.
 
 These habits lower the chance of contact. They do not remove all risk:
 
+![Dog in a garage near a closed cabinet, with a pouch placed on a high shelf out of reach](/static/img/are-rodent-repellent-pouches-safe-for-pets-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 1. **Use pouches where pets do not go.** Parked cars, stored RVs, boats, closed sheds, and attics are the typical places. See our [garage and shed guide](/rodent-repellent-pouches-for-garage-and-shed/).
 2. **Go high or behind a door.** Closed cabinets and high shelves work better than floor corners in rooms your pets use.
 3. **Skip cat zones.** Keep pouches away from litter boxes, food bowls, beds, and favorite sleeping spots.
@@ -70,6 +72,8 @@ These habits lower the chance of contact. They do not remove all risk:
 Signs depend on the oil and the amount. Pet Poison Helpline lists drooling, vomiting, tremors, wobbliness, and trouble breathing among the signs of essential oil exposure. The ASPCA adds unsteadiness, depression, and in severe cases low body temperature. Cats may also paw at the mouth or drool after grooming oil off their fur.
 
 ## What to do if a pet chews or eats a pouch
+
+![Owner calling a vet helpline while holding a chewed sachet in a bag next to their cat](/static/img/are-rodent-repellent-pouches-safe-for-pets-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Move your pet away** from the pouch and pick up any pieces.
 2. **Keep the package.** The ingredient list and percentages help your vet or the helpline.

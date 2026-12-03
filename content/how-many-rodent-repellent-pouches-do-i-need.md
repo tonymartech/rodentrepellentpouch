@@ -32,6 +32,8 @@ Two things to know before you do the math:
 
 The square footage below uses common example sizes so you can see the math. Measure your own space and adjust. Prevention counts assume no current signs of mice. Round up.
 
+![Two-car garage with pouches placed in the corners and on a shelf](/static/img/how-many-rodent-repellent-pouches-do-i-need-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 | Space | Example size | Prevention at 1 per 125 sq ft | At 50 sq ft per pouch | Brand guidance for this space | Practical starting point |
 |---|---|---|---|---|---|
 | Car engine bay (parked) | Not floor-based | n/a | n/a | EarthKind: 1 under the hood in storage, plus 1 in the trunk and 1 in the cabin ([FAQ](https://www.earthkind.com/pages/faq/can-i-use-fresh-cab-in-a-vehicle-where-should-i-place-it)) | 1 under hood + 2 inside = 3 per car; remove the hood pouch before driving |
@@ -80,6 +82,8 @@ If you were using a pouch rated at 50 sq ft instead, prevention alone would be 4
 - Total: **2 pouches**. The bigger win is moving the seed into a sealed metal or heavy plastic bin.
 
 ## Placement tips that matter more than the count
+
+![Pouch placed along a wall next to a gap where rodents travel](/static/img/how-many-rodent-repellent-pouches-do-i-need-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 - **Walls and corners first.** Mice travel along edges, not across open floors.
 - **Entry points.** Where pipes, wires and vents come in, under garage doors, and around RV and boat hull openings.

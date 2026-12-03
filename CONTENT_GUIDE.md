@@ -23,7 +23,10 @@ nav: <optional short label if page belongs in top nav>
 ```
 
 ## Images (required for every article)
-- Every article gets a hero photo generated with codex CLI (ChatGPT plan, not a paid API): add a line `<slug><TAB><scene>` to `img-src/prompts.tsv`, run `./gen_images.sh` (sequential, about 2 min per image), output `static/img/<slug>.jpg` 1200x800.
+- Every article gets 3 photos generated with codex CLI (ChatGPT plan, not a paid API): 1 hero + 2 inline.
+  - Hero: add `<slug><TAB><scene>` to `img-src/prompts.tsv` -> `static/img/<slug>.jpg`.
+  - Inline: add `<slug>-2` and `<slug>-3` rows to `img-src/inline.tsv` as `id<TAB>slug<TAB>## exact heading<TAB>scene<TAB>alt`, pick sections a photo actually helps (placement, prep, signs, sealing).
+  - Run `JOBS=5 ./gen_images.sh` (parallel, about 2 min per image per slot), then `.venv/bin/python insert_inline.py` to place inline images under their headings.
 - Scene: realistic editorial photo, no text, no logos, no rodents, no dead animals. Alt text describes what is actually in the photo.
 - Add the page to the "Guides" list on `content/index.md`.
 

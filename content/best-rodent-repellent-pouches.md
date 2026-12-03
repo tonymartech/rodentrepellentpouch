@@ -15,6 +15,8 @@ The best rodent repellent pouch is the one whose label matches your space: a veh
 
 We compared labels and published specs, not lab tests. For each brand we read the manufacturer page or a major retailer listing (Tractor Supply, Lowe's, Target) in December 2026 and recorded what was stated. When a fact was not published on the pages we checked, the table says so. We did not rank products by how well they work, because no independent study compares these brands against each other.
 
+![Flat lay of five pouches with a scale, ruler and notepad used to compare them](/static/img/best-rodent-repellent-pouches-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 Gardenizi, which runs this site, sells its own plant-oil repellent. We left it out of the table so the comparison stays about other brands' public specs.
 
 ## The comparison table
@@ -75,6 +77,8 @@ Lists four oils with castor oil as a slow-release base and states about 65 sq ft
 Made by Scotts. The label lists four actives with percentages and is the most specific about replacement: every 30 days, or sooner if activity continues. It covers the smallest area per pouch in this list (8 sq ft), so it suits tight spots like under sinks and storage bins.
 
 ## How to choose by use case
+
+![An RV compartment, a car engine bay and a shed shelf, each with a pouch suited to the space](/static/img/best-rodent-repellent-pouches-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 **Car engine bay or parked vehicle.** Look for a label that names vehicles. Fresh Cab, Grandpa Gus's, Mighty Mint, and Sofyre all mention cars or trucks. Keep pouches off belts, manifolds, and anything that gets hot.
 

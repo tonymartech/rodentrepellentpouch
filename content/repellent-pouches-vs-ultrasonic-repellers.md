@@ -57,11 +57,15 @@ We compared published specs, labels and Extension guidance. Cost figures below a
 
 Even if you accept a short-term effect, the physics works against ultrasonic units in the places mice actually live. UC IPM notes the sound does not get behind objects, so a garage full of shelving or an attic full of boxes is mostly in a sound shadow. Mice nest in exactly those shadowed spots: behind appliances, inside wall voids, under insulation.
 
+![Ultrasonic plug-in behind boxes and furniture, which block its sound](/static/img/repellent-pouches-vs-ultrasonic-repellers-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 Power is the other issue. Most stored vehicles, sheds, boat cabins and attics have no convenient outlet, and battery units need regular battery changes to stay on.
 
 ## Where pouches fall short
 
 Pouches have their own weak spots, and they are worth saying plainly.
+
+![A small pouch in a large open workshop with the door wide open](/static/img/repellent-pouches-vs-ultrasonic-repellers-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 - **The scent fades.** Most labels list about 30 days. Heat speeds that up. See [how long pouches last](/how-long-do-rodent-repellent-pouches-last/).
 - **Airflow carries scent away.** Open barns, drafty garages and well-vented attics dilute it. Our [attic guide](/rodent-repellent-pouches-for-attic/) explains why pouches are only a supplement there.

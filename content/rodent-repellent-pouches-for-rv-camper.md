@@ -22,6 +22,8 @@ Camping World's RV guide notes that rodents [seek shelter and insulation as temp
 
 Work through these in order. Pouches come near the end because they work best once the easy wins are done.
 
+![Travel trailer interior emptied out with cabinets and fridge open for storage](/static/img/rodent-repellent-pouches-for-rv-camper-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 ### 1. Clear out every bit of food
 
 Camping World recommends starting with [a deep clean of the refrigerator, pantry and any other place food is stored](https://blog.campingworld.com/learn-to-rv/how-to-keep-rodents-out-of-rv/), including overhead cabinets and coolers in the bays. Wipe shelves, then prop the fridge door open once it is off. Take home pet food, birdseed, and anything in paper or cardboard.
@@ -55,6 +57,8 @@ Good Sam recommends [monthly or bi-monthly checks](https://blog.goodsam.com/keep
 ## Where to put pouches in an RV
 
 Camping World lists common repellent locations as [underneath compartments, under the kitchen counter, below the bathroom sink, and the engine compartment on a motorhome](https://blog.campingworld.com/learn-to-rv/how-to-keep-rodents-out-of-rv/). EarthKind's RV directions add [the cab and the living area](https://www.earthkind.com/products/fresh-cab-rodent-repellent).
+
+![Pouch placed inside an RV exterior utility bay](/static/img/rodent-repellent-pouches-for-rv-camper-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 | Zone | Where to set the pouch | Notes |
 |---|---|---|

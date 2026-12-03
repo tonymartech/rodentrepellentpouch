@@ -34,6 +34,8 @@ These are also the spots you will inspect in spring.
 
 Do these in order. Pouches go in last because they work best once the easy wins are done.
 
+![Cleaning grass clippings off a riding mower before winter storage](/static/img/rodent-repellent-pouches-for-lawn-mower-and-tractor-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 1. **Clean the whole machine.** Cub Cadet's off-season guide says to [clean the underside of the deck](https://www.cubcadet.com/en_US/knowledge-center/knowledge-how-to-store-your-cub-cadet-riding-mower-in-the-off-season.html) of dirt, clippings and debris. Brush or blow off the top of the deck, the footrests and around the engine too. Clippings are nesting material.
 2. **Treat or manage the fuel.** Briggs & Stratton notes that [gasoline goes stale in about 30 days after pumping](https://www.briggsandstratton.com/en-us/support/videos/how-to-store-your-tractor-for-winter) and recommends fuel stabilizer before winter storage. Follow your engine manual.
 3. **Pull the battery.** Both Cub Cadet and Briggs & Stratton describe removing the battery and storing it somewhere dry. That also clears out a favorite nest spot under the seat. Check your operator's manual for your model.
@@ -105,6 +107,8 @@ OSU Extension recommends inspecting equipment [before storage, throughout winter
 ## Spring check before the first start
 
 This is the step that saves a starter or a wiring harness.
+
+![Checking a tractor engine with a flashlight before the first spring start](/static/img/rodent-repellent-pouches-for-lawn-mower-and-tractor-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 1. **Remove every pouch first,** especially anything near the engine. Then take the tag off the key.
 2. **Open the air filter housing.** Look for nesting material or a chewed filter and replace the filter if in doubt.

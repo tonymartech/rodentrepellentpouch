@@ -79,3 +79,4 @@ code { font-size: 0.9em; background: var(--tint); padding: 1px 5px; border-radiu
 
 .hero { margin: 0 0 28px; }
 .hero img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; background: var(--tint); }
+img.inline { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; background: var(--tint); margin: 6px 0 4px; }

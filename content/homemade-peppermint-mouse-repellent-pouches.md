@@ -50,6 +50,8 @@ A common dropper delivers roughly 20 drops per milliliter (rule of thumb; droppe
 
 Essential oils are volatile, which means they evaporate readily at room temperature. That is what makes them smell strong, and it is also why they do not last. NC State Extension notes that [highly volatile oils disappear quickly once introduced into the environment](https://content.ces.ncsu.edu/surveillance-and-management-of-common-structure-invading-mice), and concludes that repellents, peppermint included, "are not a reliable form of mouse management or prevention."
 
+![Fresh and dried-out cotton balls side by side, showing how fast peppermint oil fades](/static/img/homemade-peppermint-mouse-repellent-pouches-2.jpg){: .inline loading=lazy width=1200 height=800}
+
 A cotton ball holds oil loosely over a lot of surface area, so it gives up its scent fast. A People's Pharmacy reader tip says to [refresh the cotton every week or so when the scent fades](https://peoplespharmacy.com/articles/how-to-discourage-mice-with-peppermint-oil), and the editors add that they could find no scientific studies on it. Heat and airflow speed things up further, the same way they shorten the life of commercial pouches; see [how long rodent repellent pouches last](/how-long-do-rodent-repellent-pouches-last/) for the factors.
 
 Commercial pouches mix a low percentage of oil into a slow-release carrier, which is why labels can list about 30 days. They still fade, just on a longer, stated schedule.
@@ -59,6 +61,8 @@ Asked about peppermint on Ask Extension, an expert answered that [peppermint is 
 ## Safety: skin, kids, pets and heat
 
 Pure essential oil is far more concentrated than a commercial pouch, where the label lists a small percentage of plant oils, for example 1% combined peppermint and cinnamon oil in [Grandpa Gus's](https://www.tractorsupply.com/tsc/product/grandpa-guss-mouse-repellent-pouches-12-pack-2519435) or 2% balsam fir oil in [Fresh Cab](https://www3.epa.gov/pesticides/chem_search/ppls/082016-00001-20230410.pdf). Handle it with some care.
+
+![Essential oil and gloves stored high, out of reach of children and pets](/static/img/homemade-peppermint-mouse-repellent-pouches-3.jpg){: .inline loading=lazy width=1200 height=800}
 
 ### Skin and eyes
 

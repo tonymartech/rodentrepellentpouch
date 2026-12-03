@@ -1,4 +1,5 @@
 .venv/
 __pycache__/
 .DS_Store
-img-src/
+img-src/*
+!img-src/*.tsv
